@@ -5,7 +5,6 @@ type: software
 authors:
   - family-names: Pathak
     given-names: Ansh
-    affiliation: "Independent Researcher"
     email: pathakansh10@gmail.com
 repository-code: "https://github.com/abc000cool/bli-power-balance"
 license: BSD-3-Clause
